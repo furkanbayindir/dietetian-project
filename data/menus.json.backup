@@ -1,0 +1,140 @@
+[
+  {
+    "id": "1763228170017",
+    "dietitianId": "6918b507ad566c565229ad70",
+    "dietitianName": "Dr. Ayşe Yılmaz",
+    "weekStartDate": "2025-11-17",
+    "meals": {
+      "monday": {
+        "lunch": [],
+        "dinner": []
+      },
+      "tuesday": {
+        "lunch": [],
+        "dinner": []
+      },
+      "wednesday": {
+        "lunch": [],
+        "dinner": []
+      },
+      "thursday": {
+        "lunch": [],
+        "dinner": []
+      },
+      "friday": {
+        "lunch": [],
+        "dinner": []
+      },
+      "saturday": {
+        "lunch": [],
+        "dinner": []
+      },
+      "sunday": {
+        "lunch": [],
+        "dinner": []
+      }
+    },
+    "createdAt": "2025-11-15T17:36:10.017Z",
+    "updatedAt": "2025-11-15T17:36:10.017Z"
+  },
+  {
+    "id": "1763228921144",
+    "dietitianId": "6918b507ad566c565229ad70",
+    "dietitianName": "Dr. Ayşe Yılmaz",
+    "weekStartDate": "2025-11-17",
+    "meals": {
+      "monday": {
+        "lunch": [
+          {
+            "name": "TANDIR ÇORBA",
+            "description": "",
+            "calories": 183,
+            "portion": "1 kase",
+            "ingredients": [
+              ""
+            ],
+            "allergens": [
+              "gluten"
+            ],
+            "rating": 0,
+            "day": "monday",
+            "mealType": "lunch"
+          },
+          {
+            "name": "KURU FASULYE YEMEĞİ",
+            "description": "",
+            "calories": 260,
+            "portion": "8 pişmiş yemek kaşığı",
+            "ingredients": [
+              ""
+            ],
+            "allergens": [
+              "gluten"
+            ],
+            "rating": 0,
+            "day": "monday",
+            "mealType": "lunch"
+          },
+          {
+            "name": "TEL ŞEHRİYELİ PİRİNÇ PİLAVI",
+            "description": "",
+            "calories": 336,
+            "portion": "8 pişmiş yemek kaşığı",
+            "ingredients": [
+              ""
+            ],
+            "allergens": [
+              "gluten",
+              "süt ürünleri"
+            ],
+            "rating": 0,
+            "day": "monday",
+            "mealType": "lunch"
+          },
+          {
+            "name": "YOĞURTLU ATOM",
+            "description": "",
+            "calories": 0,
+            "portion": "",
+            "ingredients": [
+              ""
+            ],
+            "allergens": [
+              "süt ve süt ürünleri"
+            ],
+            "rating": 0,
+            "day": "monday",
+            "mealType": "lunch"
+          }
+        ],
+        "dinner": []
+      },
+      "tuesday": {
+        "lunch": [],
+        "dinner": []
+      },
+      "wednesday": {
+        "lunch": [],
+        "dinner": []
+      },
+      "thursday": {
+        "lunch": [],
+        "dinner": []
+      },
+      "friday": {
+        "lunch": [],
+        "dinner": []
+      },
+      "saturday": {
+        "lunch": [],
+        "dinner": []
+      },
+      "sunday": {
+        "lunch": [],
+        "dinner": []
+      }
+    },
+    "createdAt": "2025-11-15T17:48:41.144Z",
+    "updatedAt": "2025-11-15T17:48:41.144Z"
+  }
+]
