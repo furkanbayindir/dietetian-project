@@ -8,9 +8,10 @@ import bcrypt from 'bcryptjs';
 // Kullanıcı güncelle (Sadece diyetisyen)
 export async function PUT(
   request: Request,
-  { params }: { params: { id: string } }
+  context: { params: Promise<{ id: string }> }
 ) {
   try {
+    const params = await context.params;
     const session = await getServerSession(authOptions);
 
     // Yetki kontrolü
@@ -81,9 +82,10 @@ export async function PUT(
 // Kullanıcı sil (Sadece diyetisyen)
 export async function DELETE(
   request: Request,
-  { params }: { params: { id: string } }
+  context: { params: Promise<{ id: string }> }
 ) {
   try {
+    const params = await context.params;
     const session = await getServerSession(authOptions);
 
     // Yetki kontrolü
@@ -132,9 +134,10 @@ export async function DELETE(
 // Tek kullanıcı getir (Sadece diyetisyen)
 export async function GET(
   request: Request,
-  { params }: { params: { id: string } }
+  context: { params: Promise<{ id: string }> }
 ) {
   try {
+    const params = await context.params;
     const session = await getServerSession(authOptions);
 
     // Yetki kontrolü
